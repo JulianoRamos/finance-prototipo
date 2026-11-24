@@ -27,6 +27,9 @@ Este repositório é público: as telas só trazem dados fictícios.
 | --- | --- |
 | `Contas` | A lista de contas do contexto, com o saldo de cada uma, e o detalhe da conta, com os saldos (hoje, numa data e o inicial) e as movimentações; os formulários de criar e editar, e os diálogos de nova movimentação, ajustar o saldo e desativar |
 | `ContasCelular` | Contas no celular: a lista, o detalhe como página própria, as movimentações como lista, o formulário com as ações fixas no rodapé e os diálogos como folha |
+| `Lancamentos` | A lista de lançamentos do mês, com o filtro de tipo, a busca e a paginação, e o detalhe com as parcelas e a situação de cada uma; o formulário de novo lançamento, à vista ou parcelado, com a prévia das parcelas e o "já pago"; a edição; o menu de ações da parcela e os diálogos de pagar, corrigir, cancelar e desfazer o pagamento; e a exclusão |
+| `LancamentosCelular` | Lançamentos no celular: a lista com a ação principal fixa no rodapé, o detalhe com as parcelas e o novo lançamento, à vista ou parcelado, como folha |
+| `Categorias` | A árvore de categorias das pessoas físicas, com as abas de despesa e de receita, o total do mês, a busca e a paginação pelo primeiro nível; o menu de ações de cada categoria, renomear na linha, mover, reativar, a nova categoria, a nova subcategoria e a desativação |
 
 ## Estados
 
@@ -49,3 +52,8 @@ Cada tela mostra os estados por opções do Claude Design. Uma spec ou um ticket
 | `estado` | `Contas` | `lista`, `vazia`, `carregando`, `erro` |
 | `modo` | `Contas` | `detalhe`, `nova`, `editar`, `movimentacao`, `ajuste`, `desativar` |
 | `tela` | `ContasCelular` | `lista`, `detalhe`, `nova`, `movimentacao`, `ajuste`, `desativar` |
+| `estado` | `Lancamentos` | `lista`, `busca_sem_resultado`, `vazia`, `carregando`, `erro` |
+| `modo` | `Lancamentos` | `detalhe`, `nova_despesa`, `nova_receita_paga`, `editar`, `menu_parcela_aberta`, `menu_parcela_paga`, `pagar_parcela`, `corrigir_parcela`, `cancelar_parcela`, `desfazer_pagamento`, `excluir` |
+| `tela` | `LancamentosCelular` | `lista`, `detalhe`, `nova`, `nova_parcelada` |
+| `estado` | `Categorias` | `arvore`, `busca`, `busca_sem_resultado`, `carregando`, `erro` |
+| `modo` | `Categorias` | `arvore`, `menu`, `menu_desativada`, `renomear`, `mover`, `reativada`, `nova_categoria`, `nova_subcategoria`, `desativar` |

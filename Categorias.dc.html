@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Categorias</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0761d1}a:hover{color:#0a4fa8}
+</style>
+</helmet>
+<div style="min-height: 1000px; display: flex; flex-wrap: wrap; font-family: 'Geist', Arial, sans-serif; font-size: 14px; line-height: 20px; color: #4d4d4d; background: #f2f2f2">
+
+<nav aria-label="Principal" style="flex: 0 0 280px; box-sizing: border-box; background: #ffffff; border-right: 1px solid #ebebeb; padding: 12px; display: flex; flex-direction: column; gap: 2px">
+<a href="Inicio.dc.html" aria-label="Finance, ir para o início" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 8px; color: #171717; text-decoration: none; margin-bottom: 4px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 6px; background: #171717; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; line-height: 24px; font-weight: 600">F</span><span style="font-size: 16px; line-height: 24px; font-weight: 600; letter-spacing: -0.32px">Finance</span></a>
+<button type="button" aria-haspopup="listbox" aria-expanded="false" style="font: inherit; display: flex; align-items: center; gap: 8px; width: 100%; height: 48px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; cursor: pointer; margin-bottom: 16px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; box-sizing: border-box; border-radius: 6px; background: #ffffff; color: #171717; border: 1px solid #ebebeb; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0M15 14.5a5 5 0 0 1 6.5 5"></path></svg></span><span style="display: flex; flex-direction: column; min-width: 0; text-align: left"><span style="color: #171717; font-weight: 500">Visão Familiar</span><span style="font-size: 12px; line-height: 16px; color: #6b6b6b">Grupo · 2 pessoas físicas</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left: auto; color: #4d4d4d"><path d="m7 15 5 5 5-5"></path><path d="m7 9 5-5 5 5"></path></svg></button>
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.4px; text-transform: uppercase; color: #6b6b6b; padding: 8px 8px 4px">Geral</span>
+<a href="Inicio.dc.html" style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #4d4d4d; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"></path></svg>Início</a>
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.4px; text-transform: uppercase; color: #6b6b6b; padding: 8px 8px 4px">Dinheiro</span>
+<a href="Contas.dc.html" style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #4d4d4d; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>Contas</a>
+<a href="Lancamentos.dc.html" style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #4d4d4d; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l4 4v14H4V3z"></path><path d="M8 11h8M8 15h8M8 7h4"></path></svg>Lançamentos</a>
+<a href="Categorias.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; background: #d3e5ff; color: #171717; font-weight: 500; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h7M6 6v12h5M6 12h5"></path><rect x="13" y="9" width="8" height="6" rx="1"></rect><rect x="13" y="15" width="8" height="6" rx="1"></rect><rect x="10" y="3" width="8" height="6" rx="1"></rect></svg>Categorias</a>
+<button type="button" aria-haspopup="menu" aria-expanded="false" style="font: inherit; margin-top: auto; display: flex; align-items: center; gap: 8px; width: 100%; height: 48px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; cursor: pointer"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; border-radius: 9999px; background: #ebebeb; color: #171717; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500">AL</span><span style="display: flex; flex-direction: column; min-width: 0; text-align: left"><span style="color: #171717; font-weight: 500">Ana Lima</span><span style="font-size: 12px; line-height: 16px; color: #6b6b6b">ana@exemplo.com</span></span></button>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; position: relative">
+<div style="position: sticky; top: 0; z-index: 5; height: 56px; box-sizing: border-box; background: #ffffff; border-bottom: 1px solid #ebebeb; padding: 0 16px 0 12px; display: flex; align-items: center; gap: 12px">
+<button type="button" aria-label="Alternar barra lateral" style="width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 6px; background: transparent; color: #4d4d4d; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 3v18"></path></svg></button>
+<span aria-hidden="true" style="width: 1px; height: 16px; background: #ebebeb"></span>
+<nav aria-label="Caminho"><ol style="list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 6px"><li><span aria-current="page" style="color: #171717; font-weight: 500">Categorias</span></li></ol></nav>
+<div style="margin-left: auto; display: flex; align-items: center; gap: 4px">
+<button type="button" aria-haspopup="dialog" style="font: inherit; display: inline-flex; align-items: center; gap: 8px; width: 240px; height: 36px; padding: 0 8px 0 12px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 6px; color: #6b6b6b; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>Pesquisar…<kbd style="margin-left: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; line-height: 16px; padding: 2px 6px; border: 1px solid #ebebeb; border-radius: 6px; background: #fafafa; color: #4d4d4d">⌘K</kbd></button>
+</div>
+</div>
+
+<header style="padding: 32px 40px 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -0.96px; color: #171717">Categorias</h1>
+<span>A árvore das pessoas físicas, que todas compartilham. Arraste uma categoria para mudar o pai dela.</span>
+</div>
+<button type="button" style="font: inherit; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border: 0; border-radius: 6px; background: #171717; color: #ffffff; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Nova categoria</button>
+</header>
+
+<main style="padding: 32px 40px">
+<sc-if value="{{ estado_arvore }}" hint-placeholder-val="{{ true }}">
+<section aria-labelledby="arvore-titulo" style="max-width: 880px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 12px">
+<h2 id="arvore-titulo" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Árvore de categorias</h2>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 16px; border-bottom: 1px solid #ebebeb">
+<div role="tablist" aria-label="Natureza" style="display: flex; gap: 16px">
+<button type="button" role="tab" aria-selected="true" style="font: inherit; font-weight: 500; height: 44px; padding: 0; border: 0; background: transparent; color: #171717; box-shadow: inset 0 -2px 0 #0070f3; cursor: pointer">Despesas</button>
+<button type="button" role="tab" aria-selected="false" style="font: inherit; font-weight: 500; height: 44px; padding: 0; border: 0; background: transparent; color: #4d4d4d; cursor: pointer">Receitas</button>
+</div>
+<div style="display: flex; align-items: center; gap: 16px"><label for="busca-cat" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Buscar categoria</label><input id="busca-cat" type="search" value="{{ termo }}" placeholder="Buscar categoria" style="font: inherit; color: #171717; background: #ffffff; border: 1px solid #8a8a8a; border-radius: 6px; height: 36px; padding: 0 12px; box-sizing: border-box; width: 240px"><label style="display: inline-flex; align-items: center; gap: 8px; color: #4d4d4d"><input type="checkbox" checked="checked" style="accent-color: #171717">Mostrar desativadas</label></div>
+</div>
+<div role="treegrid" aria-label="Categorias de despesa" style="display: flex; flex-direction: column; padding: 4px 0">
+<div role="row" style="display: flex; align-items: center; gap: 12px; padding: 4px 16px; font-weight: 500; color: #6b6b6b"><span role="columnheader" style="flex: 1">Categoria</span><span role="columnheader" style="width: 140px; text-align: right">nov. de 2026</span><span role="columnheader" style="width: 72px"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Ações</span></span></div>
+<sc-for list="{{ categorias }}" as="c" hint-placeholder-count="16">
+<div role="row" aria-level="{{ c.nivel }}" style="{{ c.linhaEstilo }}">
+<span role="gridcell" style="flex: 1; display: flex; align-items: center; gap: 8px; min-width: 0">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a1a1a1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="9" cy="6" r="1"></circle><circle cx="15" cy="6" r="1"></circle><circle cx="9" cy="12" r="1"></circle><circle cx="15" cy="12" r="1"></circle><circle cx="9" cy="18" r="1"></circle><circle cx="15" cy="18" r="1"></circle></svg>
+<span style="{{ c.recuoEstilo }}"></span>
+<sc-if value="{{ c.temFilhas }}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="{{ c.rotuloRecolher }}" aria-expanded="{{ c.aberta }}" style="width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 6px; background: transparent; color: #4d4d4d; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="{{ c.setaEstilo }}"><path d="m9 18 6-6-6-6"></path></svg></button></sc-if>
+<sc-if value="{{ c.semFilhas }}" hint-placeholder-val="{{ true }}"><span style="width: 24px; flex: none"></span></sc-if>
+<sc-if value="{{ c.mostraNome }}" hint-placeholder-val="{{ true }}"><span style="{{ c.nomeEstilo }}">{{ c.antes }}<mark style="background: #d3e5ff; color: inherit; border-radius: 2px">{{ c.trecho }}</mark>{{ c.depois }}</span><sc-if value="{{ c.contexto }}" hint-placeholder-val="{{ false }}"><span style="font-size: 12px; line-height: 16px; color: #6b6b6b">categoria pai</span></sc-if></sc-if>
+<sc-if value="{{ c.renomeando }}" hint-placeholder-val="{{ false }}"><span style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0"><label for="renomear-nome" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Novo nome de {{ c.caminho }}</label><input id="renomear-nome" value="Internet e telefone" style="font: inherit; color: #171717; background: #ffffff; border: 1px solid #0070f3; outline: 2px solid #0070f3; outline-offset: 2px; border-radius: 6px; height: 32px; padding: 0 10px; box-sizing: border-box; flex: 1; max-width: 320px"><button type="button" style="font: inherit; font-weight: 500; height: 32px; padding: 0 12px; border: 0; border-radius: 6px; background: #171717; color: #ffffff; cursor: pointer">Salvar</button><button type="button" style="font: inherit; font-weight: 500; height: 32px; padding: 0 12px; box-sizing: border-box; border: 1px solid #d4d4d4; border-radius: 6px; background: #ffffff; color: #171717; cursor: pointer">Cancelar</button><span style="font-size: 12px; line-height: 16px; color: #6b6b6b; white-space: nowrap">Enter salva, Esc cancela</span></span></sc-if>
+<sc-if value="{{ c.desativada }}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 9999px; font-size: 12px; line-height: 16px; font-weight: 500; background: #f2f2f2; color: #6b6b6b">Desativada</span></sc-if>
+</span>
+<span role="gridcell" style="width: 140px; text-align: right; font-variant-numeric: tabular-nums; color: #171717">{{ c.total }}</span>
+<span role="gridcell" style="width: 72px; display: flex; justify-content: flex-end; gap: 4px; position: relative">
+<button type="button" aria-label="Nova subcategoria em {{ c.nome }}" style="width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 6px; background: transparent; color: #4d4d4d; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+<button type="button" aria-label="Ações de {{ c.nome }}" aria-haspopup="menu" aria-expanded="{{ c.expandida }}" style="{{ c.botaoEstilo }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="19" r="1"></circle></svg></button>
+<sc-if value="{{ c.menuAtiva }}" hint-placeholder-val="{{ false }}">
+<div role="menu" aria-label="Ações de {{ c.nome }}" style="position: absolute; top: calc(100% + 4px); right: 0; z-index: 10; width: 260px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 12px; box-shadow: 0 2px 2px rgba(0,0,0,0.04), 0 8px 16px -4px rgba(0,0,0,0.08); padding: 4px; display: flex; flex-direction: column; gap: 2px; text-align: left">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.4px; text-transform: uppercase; color: #6b6b6b; padding: 8px 8px 4px">{{ c.caminho }}</span>
+<button type="button" role="menuitem" style="font: inherit; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border: 0; border-radius: 6px; background: #f2f2f2; color: #171717; text-align: left; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>Renomear</button>
+<button type="button" role="menuitem" style="font: inherit; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; color: #171717; text-align: left; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9 2 12l3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"></path></svg>Mover para…</button>
+<span role="separator" style="height: 1px; background: #ebebeb; margin: 4px -4px"></span>
+<button type="button" role="menuitem" style="font: inherit; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; color: #c50000; text-align: left; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m5.7 5.7 12.6 12.6"></path></svg>Desativar categoria</button>
+</div>
+</sc-if>
+<sc-if value="{{ c.menuDesativada }}" hint-placeholder-val="{{ false }}">
+<div role="menu" aria-label="Ações de {{ c.nome }}" style="position: absolute; top: calc(100% + 4px); right: 0; z-index: 10; width: 260px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 12px; box-shadow: 0 2px 2px rgba(0,0,0,0.04), 0 8px 16px -4px rgba(0,0,0,0.08); padding: 4px; display: flex; flex-direction: column; gap: 2px; text-align: left">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.4px; text-transform: uppercase; color: #6b6b6b; padding: 8px 8px 4px">{{ c.caminho }} · desativada</span>
+<button type="button" role="menuitem" style="font: inherit; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border: 0; border-radius: 6px; background: #f2f2f2; color: #171717; text-align: left; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>Reativar categoria</button>
+<button type="button" role="menuitem" style="font: inherit; display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; color: #171717; text-align: left; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>Renomear</button>
+<span style="font-size: 12px; line-height: 16px; color: #6b6b6b; padding: 4px 8px 8px">Desativada, ela não aparece nas escolhas dos lançamentos novos e continua nos que já tem.</span>
+</div>
+</sc-if>
+</span>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{ comResultado }}" hint-placeholder-val="{{ true }}"><nav aria-label="Paginação das categorias" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; border-top: 1px solid #ebebeb"><span style="font-size: 12px; line-height: 16px; color: #6b6b6b; font-variant-numeric: tabular-nums">{{ textoPaginacao }}</span><span style="display: flex; gap: 4px"><button type="button" aria-label="Página anterior" disabled="disabled" style="width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; border-radius: 6px; border: 1px solid #d4d4d4; background: #ffffff; color: #a1a1a1; cursor: not-allowed"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" aria-label="Próxima página" style="width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; border-radius: 6px; border: 1px solid #d4d4d4; background: #ffffff; color: #171717; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button></span></nav></sc-if>
+<sc-if value="{{ semResultado }}" hint-placeholder-val="{{ false }}"><div style="padding: 32px 16px 40px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; border-top: 1px solid #ebebeb"><p style="margin: 0; color: #171717">Nenhuma categoria de despesa com “academia”.</p><span style="font-size: 12px; line-height: 16px; color: #6b6b6b">A busca procura no nome das categorias da aba aberta, também nas desativadas.</span><button type="button" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; box-sizing: border-box; border: 1px solid #d4d4d4; border-radius: 6px; background: #ffffff; color: #171717; cursor: pointer">Limpar a busca</button></div></sc-if>
+</section>
+</sc-if>
+
+<sc-if value="{{ estado_carregando }}" hint-placeholder-val="{{ false }}">
+<section aria-busy="true" aria-label="Carregando as categorias" style="max-width: 880px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<span style="height: 32px; width: 200px; border-radius: 6px; background: #f2f2f2"></span>
+<span style="height: 36px; border-radius: 6px; background: #f2f2f2"></span>
+<span style="height: 36px; border-radius: 6px; background: #f2f2f2; margin-left: 32px"></span>
+<span style="height: 36px; border-radius: 6px; background: #f2f2f2; margin-left: 32px"></span>
+<span style="height: 36px; border-radius: 6px; background: #f2f2f2"></span>
+<span style="height: 36px; border-radius: 6px; background: #f2f2f2"></span>
+</section>
+</sc-if>
+
+<sc-if value="{{ estado_erro }}" hint-placeholder-val="{{ false }}">
+<div role="alert" style="max-width: 880px; box-sizing: border-box; display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: #ffe8e8; border: 1px solid #ee0000; border-radius: 12px; color: #171717">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ee0000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v4M12 16h.01"></path></svg>
+<span style="flex: 1">Não foi possível carregar as categorias. Confira a conexão e tente de novo.</span>
+<button type="button" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; box-sizing: border-box; border: 1px solid #d4d4d4; border-radius: 6px; background: #ffffff; color: #171717; cursor: pointer">Tentar de novo</button>
+</div>
+</sc-if>
+</main>
+
+<sc-if value="{{ modo_nova }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; z-index: 20; background: rgba(23,23,23,0.4); display: flex; align-items: flex-start; justify-content: center; padding: 160px 16px 16px">
+<div role="dialog" aria-modal="true" aria-labelledby="nova-titulo" style="width: 100%; max-width: 480px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 16px; box-shadow: 0 2px 2px rgba(0,0,0,0.04), 0 8px 16px -4px rgba(0,0,0,0.08); padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="nova-titulo" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.4px; color: #171717">Nova subcategoria em Moradia</h2>
+<span>Ela é de despesa, como a categoria pai.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="nova-nome" style="font-weight: 500; color: #171717">Nome</label>
+<input id="nova-nome" value="" aria-invalid="true" aria-describedby="nova-nome-erro" style="font: inherit; color: #171717; background: #ffffff; border: 1px solid #ee0000; border-radius: 6px; height: 36px; padding: 0 12px; box-sizing: border-box">
+<span id="nova-nome-erro" style="font-size: 12px; line-height: 16px; color: #c50000">Informe o nome, com até 120 caracteres.</span>
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 8px">
+<button type="button" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; box-sizing: border-box; border: 1px solid #d4d4d4; border-radius: 6px; background: #ffffff; color: #171717; cursor: pointer">Cancelar</button>
+<button type="submit" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; border: 0; border-radius: 6px; background: #171717; color: #ffffff; cursor: pointer">Criar subcategoria</button>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ modo_nova_categoria }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; z-index: 20; background: rgba(23,23,23,0.4); display: flex; align-items: flex-start; justify-content: center; padding: 160px 16px 16px">
+<div role="dialog" aria-modal="true" aria-labelledby="nc-titulo" style="width: 100%; max-width: 480px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 16px; box-shadow: 0 2px 2px rgba(0,0,0,0.04), 0 8px 16px -4px rgba(0,0,0,0.08); padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="nc-titulo" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.4px; color: #171717">Nova categoria</h2>
+<span>No primeiro nível da árvore. Para pôr dentro de outra, use o “+” da linha dela.</span>
+</div>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px">
+<legend style="font-weight: 500; color: #171717; padding: 0; margin-bottom: 6px">Natureza</legend>
+<div style="display: flex; gap: 8px">
+<label style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; height: 36px; box-sizing: border-box; border: 1px solid #0070f3; background: #d3e5ff; border-radius: 6px; color: #171717; font-weight: 500"><input type="radio" name="natureza" checked="checked" style="accent-color: #171717">Despesa</label>
+<label style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; height: 36px; box-sizing: border-box; border: 1px solid #d4d4d4; background: #ffffff; border-radius: 6px; color: #171717; font-weight: 500"><input type="radio" name="natureza" style="accent-color: #171717">Receita</label>
+</div>
+<span style="font-size: 12px; line-height: 16px; color: #6b6b6b">Vem marcada a da aba aberta. A natureza não muda depois.</span>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="nc-nome" style="font-weight: 500; color: #171717">Nome</label>
+<input id="nc-nome" value="Pets" style="font: inherit; color: #171717; background: #ffffff; border: 1px solid #8a8a8a; border-radius: 6px; height: 36px; padding: 0 12px; box-sizing: border-box">
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 8px">
+<button type="button" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; box-sizing: border-box; border: 1px solid #d4d4d4; border-radius: 6px; background: #ffffff; color: #171717; cursor: pointer">Cancelar</button>
+<button type="submit" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; border: 0; border-radius: 6px; background: #171717; color: #ffffff; cursor: pointer">Criar categoria</button>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ modo_mover }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; z-index: 20; background: rgba(23,23,23,0.4); display: flex; align-items: flex-start; justify-content: center; padding: 120px 16px 16px">
+<div role="dialog" aria-modal="true" aria-labelledby="mov-titulo" style="width: 100%; max-width: 480px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 16px; box-shadow: 0 2px 2px rgba(0,0,0,0.04), 0 8px 16px -4px rgba(0,0,0,0.08); padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="mov-titulo" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.4px; color: #171717">Mover Internet para…</h2>
+<span>Hoje em Moradia. Os lançamentos dela vão junto.</span>
+</div>
+<fieldset style="border: 1px solid #ebebeb; border-radius: 12px; margin: 0; padding: 4px; display: flex; flex-direction: column; max-height: 320px; overflow-y: auto">
+<legend style="position: absolute; width: 1px; height: 1px; overflow: hidden">Novo pai</legend>
+<label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #171717"><input type="radio" name="novo-pai" style="accent-color: #171717">Primeiro nível, sem pai</label>
+<label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #6b6b6b"><input type="radio" name="novo-pai" disabled="disabled" style="accent-color: #171717">Moradia · onde está</label>
+<label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #171717"><input type="radio" name="novo-pai" style="accent-color: #171717">Alimentação</label>
+<label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #171717"><input type="radio" name="novo-pai" style="accent-color: #171717">Transporte</label>
+<label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #171717"><input type="radio" name="novo-pai" style="accent-color: #171717">Educação</label>
+<label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; background: #d3e5ff; color: #171717"><input type="radio" name="novo-pai" checked="checked" style="accent-color: #171717">Serviços e assinaturas</label>
+<label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px; border-radius: 6px; color: #171717"><input type="radio" name="novo-pai" style="accent-color: #171717">Outras</label>
+</fieldset>
+<span style="font-size: 12px; line-height: 16px; color: #6b6b6b">Só as categorias de despesa, como ela.</span>
+<div style="display: flex; justify-content: flex-end; gap: 8px">
+<button type="button" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; box-sizing: border-box; border: 1px solid #d4d4d4; border-radius: 6px; background: #ffffff; color: #171717; cursor: pointer">Cancelar</button>
+<button type="submit" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; border: 0; border-radius: 6px; background: #171717; color: #ffffff; cursor: pointer">Mover categoria</button>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ modo_reativada }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="position: absolute; right: 24px; bottom: 24px; z-index: 20; width: 360px; box-sizing: border-box; display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px; background: #ffffff; border: 1px solid #ebebeb; border-radius: 12px; box-shadow: 0 2px 2px rgba(0,0,0,0.04), 0 8px 16px -4px rgba(0,0,0,0.08); color: #171717">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#107d32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M20 6 9 17l-5-5"></path></svg>
+<span style="flex: 1">Material escolar foi reativada e voltou às escolhas dos lançamentos.</span>
+</div>
+</sc-if>
+
+<sc-if value="{{ modo_desativar }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; z-index: 20; background: rgba(23,23,23,0.4); display: flex; align-items: flex-start; justify-content: center; padding: 160px 16px 16px">
+<div role="alertdialog" aria-modal="true" aria-labelledby="des-titulo" aria-describedby="des-texto" style="width: 100%; max-width: 480px; box-sizing: border-box; background: #ffffff; border: 1px solid #ebebeb; border-radius: 16px; box-shadow: 0 2px 2px rgba(0,0,0,0.04), 0 8px 16px -4px rgba(0,0,0,0.08); padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<h2 id="des-titulo" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.4px; color: #171717">Desativar a categoria Internet?</h2>
+<p id="des-texto" style="margin: 0">Ela some das escolhas dos lançamentos novos e continua nos 14 lançamentos que já tem, e nos números. Dá para reativá-la depois.</p>
+<div style="display: flex; justify-content: flex-end; gap: 8px">
+<button type="button" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; box-sizing: border-box; border: 1px solid #d4d4d4; border-radius: 6px; background: #ffffff; color: #171717; cursor: pointer">Voltar</button>
+<button type="button" style="font: inherit; font-weight: 500; height: 36px; padding: 0 12px; border: 0; border-radius: 6px; background: #ee0000; color: #ffffff; cursor: pointer">Desativar categoria</button>
+</div>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;estado&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;arvore&quot;,&quot;busca&quot;,&quot;busca_sem_resultado&quot;,&quot;carregando&quot;,&quot;erro&quot;],&quot;default&quot;:&quot;arvore&quot;},&quot;modo&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;arvore&quot;,&quot;menu&quot;,&quot;menu_desativada&quot;,&quot;renomear&quot;,&quot;mover&quot;,&quot;reativada&quot;,&quot;nova_categoria&quot;,&quot;nova_subcategoria&quot;,&quot;desativar&quot;],&quot;default&quot;:&quot;arvore&quot;},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:1000}}">
+class Component extends DCLogic {
+renderVals() {
+const e = this.props.estado ?? 'arvore';
+const o = this.props.modo ?? 'arvore';
+const arvore = e === 'arvore';
+const dados = [
+['Moradia', 1, 'aberta', 'R$ 2.180,40', false],
+['Aluguel', 2, '', 'R$ 1.650,00', false],
+['Energia', 2, '', 'R$ 287,40', false],
+['Internet', 2, '', 'R$ 129,90', false],
+['Eletrodomésticos', 2, '', 'R$ 113,10', false],
+['Alimentação', 1, 'aberta', 'R$ 1.326,55', false],
+['Supermercado', 2, '', 'R$ 1.024,65', false],
+['Restaurantes', 2, '', 'R$ 301,90', false],
+['Transporte', 1, 'fechada', 'R$ 412,00', false],
+['Saúde', 1, '', 'R$ 86,90', false],
+['Educação', 1, 'aberta', 'R$ 1.930,00', false],
+['Mensalidade', 2, '', 'R$ 1.480,00', false],
+['Material escolar', 2, '', '', true],
+['Lazer', 1, '', 'R$ 129,90', false],
+['Vestuário', 1, '', '', false],
+['Serviços e assinaturas', 1, '', 'R$ 89,70', false],
+['Impostos e taxas', 1, '', '', false],
+['Despesas financeiras', 1, '', '', false]
+];
+let pai = '';
+const todas = dados.map(([nome, nivel, estadoGalho, total, desativada]) => {
+if (nivel === 1) pai = nome;
+const menuAtiva = o === 'menu' && nome === 'Internet';
+const menuDesativada = o === 'menu_desativada' && nome === 'Material escolar';
+const aberto = menuAtiva || menuDesativada;
+const renomeando = o === 'renomear' && nome === 'Internet';
+if (o === 'reativada' && nome === 'Material escolar') desativada = false;
+return {
+nome, nivel, total, desativada, renomeando,
+mostraNome: !renomeando,
+caminho: nivel === 1 ? nome : pai + ' › ' + nome,
+menuAtiva, menuDesativada,
+expandida: aberto ? 'true' : 'false',
+botaoEstilo: 'width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 6px; color: #4d4d4d; cursor: pointer; background: ' + (aberto ? '#f2f2f2' : 'transparent'),
+temFilhas: estadoGalho !== '',
+semFilhas: estadoGalho === '',
+aberta: estadoGalho === 'aberta' ? 'true' : 'false',
+rotuloRecolher: (estadoGalho === 'aberta' ? 'Recolher ' : 'Abrir ') + nome,
+setaEstilo: estadoGalho === 'aberta' ? 'transform: rotate(90deg)' : '',
+recuoEstilo: nivel === 2 ? 'flex: none; width: 24px; align-self: stretch; border-left: 1px solid #ebebeb; margin-left: 12px' : 'display: none',
+nomeEstilo: 'white-space: nowrap; overflow: hidden; text-overflow: ellipsis; ' + (desativada ? 'color: #6b6b6b' : nivel === 1 ? 'color: #171717; font-weight: 500' : 'color: #171717'),
+linhaEstilo: 'display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 2px 16px; border-top: 1px solid #ebebeb',
+antes: nome, trecho: '', depois: '', contexto: false
+};
+});
+const termo = e === 'busca' ? 'al' : e === 'busca_sem_resultado' ? 'academia' : '';
+const buscando = termo !== '';
+let categorias = todas;
+if (buscando) {
+const acha = (c) => c.nome.toLowerCase().includes(termo);
+const paisComFilha = new Set(todas.filter((c) => c.nivel === 2 && acha(c)).map((c) => c.caminho.split(' › ')[0]));
+categorias = todas.filter((c) => acha(c) || (c.nivel === 1 && paisComFilha.has(c.nome))).map((c) => {
+const k = c.nome.toLowerCase().indexOf(termo);
+const encontrou = k >= 0;
+const contexto = !encontrou;
+return Object.assign({}, c, {
+temFilhas: false, semFilhas: true, contexto,
+antes: encontrou ? c.nome.slice(0, k) : c.nome,
+trecho: encontrou ? c.nome.slice(k, k + termo.length) : '',
+depois: encontrou ? c.nome.slice(k + termo.length) : '',
+nomeEstilo: 'white-space: nowrap; overflow: hidden; text-overflow: ellipsis; ' + (contexto || c.desativada ? 'color: #6b6b6b' : 'color: #171717; font-weight: ' + (c.nivel === 1 ? '500' : '400'))
+});
+});
+}
+const achadas = categorias.filter((c) => !c.contexto).length;
+return {
+estado_arvore: arvore || buscando,
+termo,
+comResultado: !buscando || categorias.length > 0,
+semResultado: buscando && categorias.length === 0,
+textoPaginacao: buscando ? String(achadas) + ' categorias com “' + termo + '”' : '1–10 de 11 categorias de primeiro nível',
+estado_carregando: e === 'carregando',
+estado_erro: e === 'erro',
+modo_nova: arvore && o === 'nova_subcategoria',
+modo_desativar: arvore && o === 'desativar',
+modo_mover: arvore && o === 'mover',
+modo_nova_categoria: arvore && o === 'nova_categoria',
+modo_reativada: arvore && o === 'reativada',
+categorias
+};
+}
+}
+</script>
+</body>
+</html>
